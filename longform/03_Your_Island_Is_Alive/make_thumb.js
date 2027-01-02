@@ -10,5 +10,7 @@ const { chromium } = require('playwright'), { execSync } = require('child_proces
     c.save(); c.beginPath(); c.rect(0, 0, W, sea); c.clip(); c.fillStyle = 'rgba(60,20,80,.2)'; c.fillRect(0, 0, W, sea); c.restore();
     line(c, 0, sea, W, sea, 6, 'rgba(255,236,205,.9)');
     vig(c, .4);
+    const say = (l, x, y, s, gap = 1.02) => { c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.textAlign = 'left'; c.textBaseline = 'alphabetic'; c.font = `700 ${s}px Poppins`; c.letterSpacing = '-3px'; c.shadowColor = 'rgba(5,8,25,.55)'; c.shadowBlur = 34; l.forEach(([t, col], i) => { c.fillStyle = col; c.fillText(t, x, y + i * s * gap); }); c.restore(); };
+    say([['It woke', '#fff'], ['up.', '#ffcf6b']], 90, 165, 165, .92);
     return c.canvas.toDataURL('image/jpeg', .95); });
   fs.writeFileSync('thumbnail.jpg', Buffer.from(u.split(',')[1], 'base64')); execSync('ffmpeg -v error -y -i thumbnail.jpg -vf scale=1280:720:flags=lanczos -q:v 2 -update 1 t.jpg && mv t.jpg thumbnail.jpg'); await b.close(); })();
