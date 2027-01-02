@@ -41,7 +41,9 @@ On 2 January 2027 the owner said "i love the videos except i also want some real
 - ***True stories*:** five to seven real, surprising cases on one theme (lucky escapes, strange lawsuits, things everyone believes that are wrong), or one real-life situation and what actually works. Keep one thread running through to the end.
 - **Every fact needs a source found and read for that episode**, never memory. Use two for anything surprising. Keep them in `sources.md` and link them in the description. If a fact can't be confirmed, cut it or call it a legend in the narration.
 - **Say what is invented** in the description. Never make up quotes for real people.
-- Choose lighter history: inventions, hoaxes, races, mistakes, lucky breaks. Avoid wars, massacres, disasters with many deaths, recent tragedies, and private living people. Never give medical or survival advice that a real expert source doesn't back.
+- Wars, disasters and other heavy history are allowed. The owner said "dont avoid them just dont make them morbid" (2 January 2027). Tell them through people, decisions, clever escapes, odd details and what changed afterwards. Say plainly that people died when it matters, then move on: no bodies, blood, suffering shown on screen or death counts as a hook, and no jokes about victims. Mix in lighter topics too.
+- Heavy topics still have to pass approval condition 2 (advertiser-friendly). If one can't be told without failing it, pick another angle or topic.
+- Leave private living people out. Never give medical or survival advice that a real expert source doesn't back.
 - "New" here means this channel hasn't covered the event. Use our own topic, angle, script and jokes; never remake another channel's video, these two included.
 - Same stick figures, lighting, voices, length and thumbnail rules as every other episode. The A/B choices still apply; the hidden clue can be a true detail that pays off at the end.
 
