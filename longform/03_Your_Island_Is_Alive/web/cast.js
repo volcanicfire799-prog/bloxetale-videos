@@ -1,0 +1,47 @@
+// ---------- cast: every character has their own hair, outfit and colour ----------
+const C = (b, e) => Object.assign({}, b, e);
+const cap = (ctx, hx, hy, hr, a0 = Math.PI + .25, a1 = -.25) => { ctx.beginPath(); ctx.arc(hx, hy, hr + .008, a0, a1); };
+function gloss(ctx, hx, hy, hr) { ctx.fillStyle = 'rgba(255,255,255,.28)'; ellipse(ctx, hx - hr * .35, hy - hr * .8, hr * .28, hr * .08, -.35); ctx.fill(); }
+const HAIR = {
+  swoop: col => (ctx, hx, hy, hr, lw) => { // YOU: big messy quiff
+    ctx.beginPath(); ctx.moveTo(hx - hr * 1.0, hy - hr * .05); ctx.quadraticCurveTo(hx - hr * 1.3, hy - hr * .9, hx - hr * .62, hy - hr * 1.12);
+    ctx.quadraticCurveTo(hx - hr * .55, hy - hr * 1.5, hx - hr * .05, hy - hr * 1.3); ctx.quadraticCurveTo(hx + hr * .35, hy - hr * 1.7, hx + hr * .72, hy - hr * 1.28);
+    ctx.quadraticCurveTo(hx + hr * 1.3, hy - hr * .95, hx + hr * 1.0, hy - hr * .05); ctx.quadraticCurveTo(hx + hr * .88, hy - hr * .5, hx + hr * .5, hy - hr * .55);
+    ctx.quadraticCurveTo(hx + hr * .1, hy - hr * .3, hx - hr * .1, hy - hr * .62); ctx.quadraticCurveTo(hx - hr * .5, hy - hr * .32, hx - hr * .72, hy - hr * .5); ctx.quadraticCurveTo(hx - hr * .9, hy - hr * .4, hx - hr, hy - hr * .05); ctx.closePath(); fillStroke(ctx, col, lw); gloss(ctx, hx, hy - hr * .2, hr); },
+  cap: col => (ctx, hx, hy, hr, lw) => { // PIP: red cap, brim to one side
+    ctx.beginPath(); ctx.moveTo(hx - hr * .98, hy - hr * .22); ctx.quadraticCurveTo(hx - hr * 1.15, hy + hr * .15, hx - hr * .8, hy + hr * .1); ctx.lineTo(hx - hr * .75, hy - hr * .3); ctx.closePath(); fillStroke(ctx, '#c46a2c', lw);
+    ctx.beginPath(); ctx.moveTo(hx + hr * .98, hy - hr * .22); ctx.quadraticCurveTo(hx + hr * 1.15, hy + hr * .15, hx + hr * .8, hy + hr * .1); ctx.lineTo(hx + hr * .75, hy - hr * .3); ctx.closePath(); fillStroke(ctx, '#c46a2c', lw);
+    ctx.beginPath(); ctx.arc(hx, hy - hr * .16, hr * 1.06, Math.PI, 0); ctx.closePath(); fillStroke(ctx, col, lw);
+    ctx.save(); ctx.beginPath(); ctx.arc(hx, hy - hr * .16, hr * 1.06, Math.PI, 0); ctx.clip(); ctx.fillStyle = 'rgba(40,0,20,.18)'; ctx.fillRect(hx + hr * .4, hy - hr * 1.4, hr, hr * 1.3); ctx.restore();
+    ctx.beginPath(); ctx.ellipse(hx + hr * .35, hy - hr * .2, hr * 1.25, hr * .2, .06, 0, TAU); fillStroke(ctx, col, lw);
+    circle(ctx, hx, hy - hr * 1.23, .016); fillStroke(ctx, col, lw * .8); gloss(ctx, hx, hy - hr * .15, hr); },
+  tuft: col => (ctx, hx, hy, hr, lw) => { // PIP without the cap
+    const p = []; const n = 9; for (let i = 0; i <= n * 2; i++) { const a = Math.PI + .1 + i / (n * 2) * (Math.PI - .2); const r = hr * (i % 2 ? 1.42 : 1.1); p.push([hx + Math.cos(a) * r, hy + Math.sin(a) * r]); }
+    ctx.beginPath(); ctx.moveTo(...p[0]); p.forEach(q => ctx.lineTo(...q)); ctx.lineTo(hx + hr * .6, hy - hr * .5); ctx.lineTo(hx + hr * .3, hy - hr * .36); ctx.lineTo(hx, hy - hr * .58); ctx.lineTo(hx - hr * .35, hy - hr * .36); ctx.lineTo(hx - hr * .6, hy - hr * .5); ctx.closePath(); fillStroke(ctx, col, lw); },
+  granny: () => (ctx, hx, hy, hr, lw) => {
+    ctx.beginPath(); ctx.moveTo(hx - hr * 1.02, hy + hr * .15); ctx.quadraticCurveTo(hx - hr * 1.35, hy - hr * .9, hx, hy - hr * 1.18); ctx.quadraticCurveTo(hx + hr * 1.35, hy - hr * .9, hx + hr * 1.02, hy + hr * .15); ctx.quadraticCurveTo(hx + hr * .75, hy - hr * .5, hx, hy - hr * .66); ctx.quadraticCurveTo(hx - hr * .75, hy - hr * .5, hx - hr * 1.02, hy + hr * .15); fillStroke(ctx, '#cfd0d8', lw);
+    ctx.save(); ctx.translate(hx + hr * .25, hy - hr * 1.05); ctx.rotate(.2); // dusty party hat
+    const cone = () => path(ctx, [[-hr * .55, 0], [hr * .55, 0], [0, -hr * 1.35]]); cone(); ctx.fillStyle = '#b79ad0'; ctx.fill(); ctx.save(); cone(); ctx.clip(); ctx.fillStyle = '#e0c36a'; for (let i = 0; i < 4; i++) { ctx.save(); ctx.translate(0, -hr * (.12 + i * .38)); ctx.rotate(-.4); ctx.fillRect(-hr, 0, hr * 2, hr * .14); ctx.restore(); } ctx.fillStyle = 'rgba(90,80,80,.25)'; ctx.fillRect(0, -hr * 2, hr, hr * 2); ctx.restore(); cone(); fillStroke(ctx, null, lw); circle(ctx, 0, -hr * 1.38, hr * .17); fillStroke(ctx, '#efe7d4', lw); ctx.restore(); },
+  bun: col => (ctx, hx, hy, hr, lw) => { circle(ctx, hx, hy - hr * 1.3, hr * .42); fillStroke(ctx, col, lw); cap(ctx, hx, hy, hr); ctx.quadraticCurveTo(hx, hy - hr * .75, hx - hr * .97, hy - hr * .25); fillStroke(ctx, col, lw); },
+  afro: col => (ctx, hx, hy, hr, lw) => { ctx.beginPath(); for (let i = 0; i < 9; i++) { const a = Math.PI - .15 + i / 8 * (Math.PI + .3); const x = hx + Math.cos(a) * hr * 1.05, y = hy + Math.sin(a) * hr * 1.05; ctx.moveTo(x + hr * .42, y); ctx.arc(x, y, hr * .42, 0, TAU); } ctx.lineWidth = lw * 2; ctx.strokeStyle = INK; ctx.stroke(); ctx.fillStyle = col; ctx.fill(); circle(ctx, hx, hy + hr * .12, hr * .88); ctx.fillStyle = HEAD; ctx.fill(); },
+  mohawk: col => (ctx, hx, hy, hr, lw) => { const p = [[-.3, -.9], [-.45, -1.5], [-.1, -1.3], [0, -1.8], [.15, -1.3], [.5, -1.55], [.3, -.9]].map(q => [hx + q[0] * hr, hy + q[1] * hr]); path(ctx, p); fillStroke(ctx, col, lw); },
+  top: col => (ctx, hx, hy, hr, lw) => { rrect(ctx, hx - hr * .68, hy - hr * 2.0, hr * 1.36, hr * 1.25, .02); fillStroke(ctx, col, lw); ctx.fillStyle = '#c4473d'; ctx.fillRect(hx - hr * .66, hy - hr * 1.05, hr * 1.32, hr * .2); rrect(ctx, hx - hr * 1.15, hy - hr * .85, hr * 2.3, hr * .2, .02); fillStroke(ctx, col, lw); },
+  beanie: col => (ctx, hx, hy, hr, lw) => { ctx.beginPath(); ctx.arc(hx, hy - hr * .2, hr * 1.03, Math.PI, 0); ctx.closePath(); fillStroke(ctx, col, lw); rrect(ctx, hx - hr * 1.1, hy - hr * .5, hr * 2.2, hr * .36, .03); fillStroke(ctx, '#f0e6d0', lw); circle(ctx, hx, hy - hr * 1.33, hr * .2); fillStroke(ctx, '#f0e6d0', lw); },
+  bob: col => (ctx, hx, hy, hr, lw) => { ctx.beginPath(); ctx.moveTo(hx - hr * 1.18, hy + hr * .75); ctx.quadraticCurveTo(hx - hr * 1.45, hy - hr * 1.3, hx, hy - hr * 1.2); ctx.quadraticCurveTo(hx + hr * 1.45, hy - hr * 1.3, hx + hr * 1.18, hy + hr * .75); ctx.lineTo(hx + hr * .82, hy + hr * .6); ctx.quadraticCurveTo(hx + hr * .95, hy - hr * .4, hx + hr * .2, hy - hr * .62); ctx.quadraticCurveTo(hx - hr * .9, hy - hr * .45, hx - hr * .82, hy + hr * .6); ctx.closePath(); fillStroke(ctx, col, lw); },
+  curls: col => (ctx, hx, hy, hr, lw) => { for (let i = 0; i < 7; i++) { const a = Math.PI + .12 + i / 6 * (Math.PI - .24); circle(ctx, hx + Math.cos(a) * hr, hy + Math.sin(a) * hr, hr * .3); fillStroke(ctx, col, lw); } },
+  cone: col => (ctx, hx, hy, hr, lw) => { path(ctx, [[hx - hr * .6, hy - hr * .8], [hx + hr * .6, hy - hr * .8], [hx, hy - hr * 2]]); fillStroke(ctx, col, lw); },
+  bald: () => (ctx, hx, hy, hr) => gloss(ctx, hx, hy, hr),
+};
+function jacket(ctx, torso, lw) { ctx.save(); torso(); ctx.clip(); ctx.fillStyle = '#2f7fe0'; ctx.fillRect(-.13, -.7, .088, .5); ctx.fillRect(.042, -.7, .088, .5); ctx.fillStyle = 'rgba(20,10,60,.2)'; ctx.fillRect(.085, -.7, .06, .5); ctx.restore(); line(ctx, -.042, -.61, -.042, -.275, lw * .8); line(ctx, .042, -.61, .042, -.275, lw * .8); torso(); fillStroke(ctx, null, lw); }
+function overalls(ctx, torso, lw) { ctx.save(); torso(); ctx.clip(); ctx.fillStyle = '#3aa564'; ctx.fillRect(-.2, -.42, .4, .2); ctx.fillRect(-.06, -.5, .12, .1); ctx.fillRect(-.085, -.65, .032, .25); ctx.fillRect(.053, -.65, .032, .25); ctx.fillStyle = 'rgba(20,10,60,.16)'; ctx.fillRect(.045, -.5, .1, .3); ctx.restore(); line(ctx, -.12, -.42, .12, -.42, lw * .6); circle(ctx, -.068, -.48, .012); fillStroke(ctx, '#f4d35e', .006); circle(ctx, .068, -.48, .012); fillStroke(ctx, '#f4d35e', .006); torso(); fillStroke(ctx, null, lw); }
+function cardigan(ctx, torso, lw) { ctx.beginPath(); ctx.moveTo(-.125, -.4); ctx.lineTo(.125, -.4); ctx.quadraticCurveTo(.2, -.2, .19, -.13); ctx.quadraticCurveTo(0, -.09, -.19, -.13); ctx.quadraticCurveTo(-.2, -.2, -.125, -.4); fillStroke(ctx, '#5c3a86', lw); ctx.fillStyle = '#f0e6d0'; circle(ctx, 0, -.55, .013); ctx.fill(); circle(ctx, 0, -.49, .013); ctx.fill(); circle(ctx, 0, -.43, .013); ctx.fill(); }
+function glasses(ctx, hx, hy, hr, lw) { for (const s of [-1, 1]) { circle(ctx, hx + s * .075, hy - .003, .061); ctx.lineWidth = lw * .85; ctx.strokeStyle = '#a8782c'; ctx.stroke(); } line(ctx, hx - .015, hy - .005, hx + .015, hy - .005, lw * .85, '#a8782c'); }
+const YOU = { cols: ['#f28a2e', '#f28a2e'], belt: false, hat: 'none', hair: HAIR.swoop('#5a3524'), over: jacket };
+const YOU2 = C(YOU, { over: null, sock: 'R' });                         // after floor 28: no jacket, one shoe
+const PIP = { cols: ['#ffd84d', '#ffd84d'], belt: false, hat: 'none', hair: HAIR.cap('#e0322b'), over: overalls };
+const PIP2 = C(PIP, { hair: HAIR.tuft('#c46a2c') });                    // after floor 63: no cap
+const GRAN = { cols: ['#8a5cc2', '#8a5cc2'], belt: false, hat: 'none', hair: HAIR.granny(), over: cardigan, faceOver: glasses };
+const COLS = ['#e0504a', '#3b8ee0', '#43b06b', '#f0b429', '#9a5fd0', '#ef7fb0', '#36b5b0', '#8a8f9c', '#e97b36', '#5468c9'];
+const HCOL = ['#2f2422', '#6b3d22', '#d9a441', '#b5462a', '#8d8f99', '#3a4fa0', '#d45fa0', '#3a8f5c'];
+const HK = ['bun', 'afro', 'mohawk', 'top', 'beanie', 'bob', 'curls', 'cone', 'bald', 'cap'];
+function extra(seed, e = {}) { const r = rng(seed * 7919 + 13); for (let i = 0; i < 4; i++) r(); const a = COLS[Math.floor(r() * COLS.length)], k = HK[Math.floor(r() * HK.length)], st = r() < .25; let hc = HCOL[Math.floor(r() * HCOL.length)]; if (k === 'cap' && hc === '#b5462a') hc = '#3a4fa0'; if (k === 'top') hc = '#2b2530'; return C({ cols: [a, st ? '#f6f1e8' : a], belt: false, hat: 'none', hair: HAIR[k](hc) }, e); }
