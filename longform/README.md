@@ -31,7 +31,7 @@ The owner called the first ones too gimmicky, then approved this look on 2 Janua
 ## What every episode needs
 - Series take turns: *What would you do?*, *What if?*, *Would you survive?* Episode 4 is a *Would you survive?*
 - The clean stick figures from episodes 2 and 3 exactly as they are (`web/chars2.js`), with its lighting (`web/light.js`). No redesigns.
-- Kokoro voices. No burned-in captions; skip `subtitles.srt`. The owner only wants subtitles that are part of the video itself, never ones they have to add by hand (2 January 2027).
+- Kokoro voices. No subtitles of any kind: none on screen and no `subtitles.srt`. The owner decided this on 2 January 2027 ("Leave subtitles out"), so don't ask again.
 - Captivating: a danger or mystery in the first 10 seconds, a clock or count that keeps getting worse, A/B choices for the viewer, jokes, one emotional turn, and a hidden clue that pays off at the end.
 - New story, new places and new props each time. Nothing copied from earlier episodes or other channels.
 
