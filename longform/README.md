@@ -14,6 +14,12 @@ Slots: 3 Jan 2027, 5 Jan, 7 Jan, 9 Jan and so on, always two days apart, straigh
 - Keep at least three days of long videos finished and scheduled ahead: the next **three** slots should always be filled. If one is empty, make that episode now.
 - Shorts belong to another chat and post 4 times a day (10, 11, 12 and 1 o'clock). The fifth upload of the day, 9:00 AM, is for long videos. Never touch the shorts.
 
+## How the owner wants to work
+- Work on your own: "you dont need my approval". Scripts that pass the three conditions below, uploads and scheduling don't need a question first. Ask only if something essential is missing.
+- Afterwards, say what was done: platform, account, date and time, and any problem. Only say "uploaded" or "scheduled" when the tool confirms it.
+- Don't spend money or change other account settings.
+- Everything is on the branch `claude/determined-carson-6fvzap`. Only one chat at a time should make long videos, so two never fill the same slot.
+
 ## Approving a script
 The owner has approved scripts in advance, but only when **all three** are true. Write the result in `APPROVALS.md` before making the video.
 1. **New.** Checked against `APPROVALS.md`, every story on `main` and the `longform` branch, and the titles on the channel. If those records can't be read, it is not approved.
