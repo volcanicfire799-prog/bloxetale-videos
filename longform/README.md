@@ -21,11 +21,11 @@ The owner has approved scripts in advance, but only when **all three** are true.
 
 If one fails, don't queue it. Write down why, and suggest a safer and clearly different version.
 
-## Thumbnails
-The owner found the first ones too gimmicky (2 January 2027). Every thumbnail is now one calm image that looks like a still from a film:
-- Always include a few words (two to four) in clean white type with one warm accent, placed in the empty space. They add to the title and never repeat it.
+## Thumbnails (approved look, always use it)
+The owner called the first ones too gimmicky, then approved this look on 2 January 2027: "yes perfect keep this as a rule". Copy it from episodes 1 to 3; don't bring back the old style.
+- One calm image that looks like a still from a film, with real mood and light and one thing to wonder about.
+- Always include a few words (two to four): clean bold Poppins in white, usually with one warm yellow part (`#ffcf6b`) and a soft shadow. Put them in empty space, touching nothing. They add to the title and never repeat it. Used so far: "Room for one.", "Still 3:07.", "It woke up."
 - No thick outlines, tilted words, yellow banners, or shocked and shouting faces.
-- One idea, with real mood and light, and one thing to wonder about. Leave empty space.
 - It must still be clear at 210 pixels wide.
 
 ## What every episode needs
