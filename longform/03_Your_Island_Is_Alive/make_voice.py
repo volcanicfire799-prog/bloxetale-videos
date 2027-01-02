@@ -12,7 +12,7 @@ asr=sherpa_onnx.OfflineRecognizer.from_transducer(str(P/'encoder.int8.onnx'),str
 CAST=[('am_michael',1.02,1.0),('bf_emma',.9,.95),('af_heart',1.0,1.26),('bm_lewis',1.0,.95),('bm_george',.98,.95)]
 SPEED={'1.4':.9,'1.5':.86,'2.5':.94,'2.8':.92,'4.10':.9,'4.11':.9,'5.5':.9,'5.11':.84,'6.5':.84,'7.5':.84,'7.6':.94,'8.12':.9,'8.15':.9,'9.4':.84,'9.11':.9,'9.12':.84,'10.1':.9,'11.3':.9,'11.6':.92,'11.7':.84,'11.8':.92,'12.2':.9,'12.5':.94,'12.6':.84,'12.11':.84,'12.13':.95,'12.14':.84}
 GAP={'1.2':.3,'1.3':.34,'3.9':.34,'4.3':.5,'4.5':.5,'5.9':.4,'7.2':.34,'8.13':.55,'9.5':.5,'9.10':.3,'10.2':.34,'11.6':.5,'11.9':.4,'12.10':.45,'12.13':.45}      # air between sentences
-SAY=[(r'\bWren\b','Ren'),(r'\bBram\b','Bram')]; SR=24000
+SAY=[(r'^Fine for who\?$','Fine, for who?'),(r'\bWren\b','Ren'),(r'\bBram\b','Bram')]; SR=24000
 NUM={'1':'one','2':'two','3':'three','4':'four','5':'five','6':'six','7':'seven','8':'eight','9':'nine','10':'ten','11':'eleven','19':'nineteen','30':'thirty','40':'forty','60':'sixty','16':'sixty','20':'twenty','80':'eighty'}
 toks=lambda s:re.findall(r"[A-Za-z0-9]+(?:['’][A-Za-z]+)?",s)
 def words(x,sent):

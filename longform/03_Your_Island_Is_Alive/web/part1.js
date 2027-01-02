@@ -149,7 +149,7 @@ fx(s_('6.3'), 'page'); fx(wd('6.3', 'island') - .1, 'scrib'); fx(wd('6.3', 'turt
 shot(s_('6.4') - .15, (ctx, t, q, d) => { cam(ctx, 960, 560, 1.06); BG.kitchen(ctx); vig(ctx, .7); nbook(ctx, t, c => { pgA(ctx, t)(c); [[-180, -40], [520, -40], [-500, 170], [180, 170]].forEach(([x, y], i) => { const k = P(t, wd('6.4', 'same') - .2 + i * .55, .9, x => x); if (k) chScrib(c, x, y, 62, k); }); }); });
 for (let i = 0; i < 4; i++) fx(wd('6.4', 'same') - .2 + i * .55, 'scrib', 1.1);
 shot(s_('6.5') - .2, (ctx, t, q, d) => { raysBG(ctx, '#5a2438', '#1c1430', t); chain(ctx, -100, 380 + sin(t * 2) * 8, 2020, 700, 250); big(ctx, 960, 210, 'A CHAIN', 190, '#fff', pop(t, wd('6.5', 'chain') - .1), -.03); });
-fx(wd('6.5', 'chain') - .1, 'slam', .9); fx(wd('6.5', 'chain') + .1, 'chain', 1);
+fx(wd('6.5', 'chain') + .3, 'slam', .7); fx(e_('6.5') + .05, 'chain', 1);
 shot(s_('6.6') - .2, (ctx, t, q, d) => { push(ctx, q, d, [1500, 860, 1.5], [380, 420, 1.35], ease); BG.slope(ctx, t); chain(ctx, 210, 205, 760, 560, 84); chain(ctx, 760, 560, 1560, 1130, 84); hook(ctx, 200, 230, .95); });
 shot(wd('6.6', 'You', 1) - .2, (ctx, t, q) => { cam(ctx, 900, 720, 1.3); BG.top(ctx, t, 1300); hook(ctx, 900, 850, 1.7); const a = sin(t * 3) * .45; ctx.save(); ctx.translate(900, 470); ctx.rotate(a); you(ctx, 0, 460, 400, t, { shadow: false, arms: { L: [2.9, .1], R: [2.9, .1] }, face: { mouth: 'grin', eyes: 'happy' }, legs: { L: [.4, -.5], R: [.5, -.6] } }); ctx.restore(); });
 fx(s_('6.6') + .3, 'chain', .8); fx(wd('6.6', 'hook') - .1, 'bell', .9); fx(wd('6.6', 'swing') - .2, 'creak', .7);
