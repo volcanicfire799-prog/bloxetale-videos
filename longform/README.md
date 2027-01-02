@@ -29,11 +29,21 @@ The owner called the first ones too gimmicky, then approved this look on 2 Janua
 - It must still be clear at 210 pixels wide.
 
 ## What every episode needs
-- Series take turns: *What would you do?*, *What if?*, *Would you survive?* Episode 4 is a *Would you survive?*
+- Made-up and real episodes take turns. Made-up: *What would you do?*, *What if?*, *Would you survive?* in turn. Real: *You were there* and *True stories* in turn (see below). **Episode 4 is real: *You were there*.** Episode 5 is made up: *Would you survive?*
 - The clean stick figures from episodes 2 and 3 exactly as they are (`web/chars2.js`), with its lighting (`web/light.js`). No redesigns.
 - Kokoro voices. No subtitles of any kind: none on screen and no `subtitles.srt`. The owner decided this on 2 January 2027 ("Leave subtitles out"), so don't ask again.
 - Captivating: a danger or mystery in the first 10 seconds, a clock or count that keeps getting worse, A/B choices for the viewer, jokes, one emotional turn, and a hidden clue that pays off at the end.
 - New story, new places and new props each time. Nothing copied from earlier episodes or other channels.
+
+## Real episodes
+On 2 January 2027 the owner said "i love the videos except i also want some real life situations or historical events", and gave two examples: "Could You Become a Billionaire If You Woke Up in 1920?" (ends, 15:53) and "2 Hours Of Fun Facts To Make You Feel Snug As A Bug" (Trust Me Bro Compilations, made of 18 to 25 minute videos). Only their titles, descriptions, chapters and numbers were read, not the videos.
+- ***You were there*:** you wake up in a real place and year with one goal, a running count (money, days, miles), and real events you have to get through. You and your choices are invented; the places, prices, dates and events are real.
+- ***True stories*:** five to seven real, surprising cases on one theme (lucky escapes, strange lawsuits, things everyone believes that are wrong), or one real-life situation and what actually works. Keep one thread running through to the end.
+- **Every fact needs a source found and read for that episode**, never memory. Use two for anything surprising. Keep them in `sources.md` and link them in the description. If a fact can't be confirmed, cut it or call it a legend in the narration.
+- **Say what is invented** in the description. Never make up quotes for real people.
+- Choose lighter history: inventions, hoaxes, races, mistakes, lucky breaks. Avoid wars, massacres, disasters with many deaths, recent tragedies, and private living people. Never give medical or survival advice that a real expert source doesn't back.
+- "New" here means this channel hasn't covered the event. Use our own topic, angle, script and jokes; never remake another channel's video, these two included.
+- Same stick figures, lighting, voices, length and thumbnail rules as every other episode. The A/B choices still apply; the hidden clue can be a true detail that pays off at the end.
 
 ## How to make one
 1. Copy the newest episode's folder (without its mp4, audio and picture files). Write `script.txt` (`id|voice|text`) and `lines.json`, about 1,850 words.
