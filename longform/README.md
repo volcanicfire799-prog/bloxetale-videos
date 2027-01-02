@@ -8,6 +8,7 @@ Slots: 3 Jan 2027, 5 Jan, 7 Jan, 9 Jan and so on, always two days apart, straigh
 | 1 | Would You Survive 100 Floors? | Would you survive? | Sun 3 Jan 2027 |
 | 2 | What If Time Stopped For Everyone But You? | What if? | Tue 5 Jan 2027 |
 | 3 | What Would You Do If Your Island Was Alive? | What would you do? | Thu 7 Jan 2027 |
+| 4 | Could You Win the Worst Race in Olympic History? | You were there (real) | Sat 9 Jan 2027 |
 
 ## The three-day buffer
 - Keep at least three days of long videos finished and scheduled ahead: the next **three** slots should always be filled. If one is empty, make that episode now.
@@ -24,12 +25,12 @@ If one fails, don't queue it. Write down why, and suggest a safer and clearly di
 ## Thumbnails (approved look, always use it)
 The owner called the first ones too gimmicky, then approved this look on 2 January 2027: "yes perfect keep this as a rule". Copy it from episodes 1 to 3; don't bring back the old style.
 - One calm image that looks like a still from a film, with real mood and light and one thing to wonder about.
-- Always include a few words (two to four): clean bold Poppins in white, usually with one warm yellow part (`#ffcf6b`) and a soft shadow. Put them in empty space, touching nothing. They add to the title and never repeat it. Used so far: "Room for one.", "Still 3:07.", "It woke up."
+- Always include a few words (two to four): clean bold Poppins in white, usually with one warm yellow part (`#ffcf6b`) and a soft shadow. Put them in empty space, touching nothing. They add to the title and never repeat it. Used so far: "Room for one.", "Still 3:07.", "It woke up.", "32 started. 14 finished."
 - No thick outlines, tilted words, yellow banners, or shocked and shouting faces.
 - It must still be clear at 210 pixels wide.
 
 ## What every episode needs
-- Made-up and real episodes take turns. Made-up: *What would you do?*, *What if?*, *Would you survive?* in turn. Real: *You were there* and *True stories* in turn (see below). **Episode 4 is real: *You were there*.** Episode 5 is made up: *Would you survive?*
+- Made-up and real episodes take turns. Made-up: *What would you do?*, *What if?*, *Would you survive?* in turn. Real: *You were there* and *True stories* in turn (see below). Episode 4 was real (*You were there*). **Episode 5 is made up: *Would you survive?*** Episode 6 is real: *True stories*.
 - The clean stick figures from episodes 2 and 3 exactly as they are (`web/chars2.js`), with its lighting (`web/light.js`). No redesigns.
 - Kokoro voices. No subtitles of any kind: none on screen and no `subtitles.srt`. The owner decided this on 2 January 2027 ("Leave subtitles out"), so don't ask again.
 - Captivating: a danger or mystery in the first 10 seconds, a clock or count that keeps getting worse, A/B choices for the viewer, jokes, one emotional turn, and a hidden clue that pays off at the end.
