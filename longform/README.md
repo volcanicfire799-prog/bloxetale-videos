@@ -40,10 +40,18 @@ The owner asked for shorter titles on 2 January 2027 ("there are alot of words")
 
 ## What every episode needs
 - Made-up and real episodes take turns. Made-up: *What would you do?*, *What if?*, *Would you survive?* in turn. Real: *You were there* and *True stories* in turn (see below). Episode 4 was real (*You were there*). **Episode 5 is made up: *Would you survive?*** Episode 6 is real: *True stories*.
-- The clean stick figures from episodes 2 and 3 exactly as they are (`web/chars2.js`), with its lighting (`web/light.js`). No redesigns.
+- From episode 5, Bo and the thick marker look, every time (see "The look and the main character"). Episodes 1 to 4 keep the old stick figures.
 - Kokoro voices. No subtitles of any kind: none on screen and no `subtitles.srt`. The owner decided this on 2 January 2027 ("Leave subtitles out"), so don't ask again.
 - Captivating: a danger or mystery in the first 10 seconds, a clock or count that keeps getting worse, A/B choices for the viewer, jokes, one emotional turn, and a hidden clue that pays off at the end.
 - New story, new places and new props each time. Nothing copied from earlier episodes or other channels.
+
+## The look and the main character: Bo
+The owner picked one look for every new long video on 2 January 2027: "forget ziggy i only want to use bo and is style". Don't bring back Ziggy or the ink look.
+- **Style:** very thick black outlines, small faces set off-centre towards where they look, black tube arms and legs, soft backgrounds without black lines, blurry blue burst screens, chunky red labels.
+- **Bo is the main character of every episode, always the same:** round white face ("keep the round face"), pink cheeks, teal bobble hat with an orange bobble, yellow shirt with one pocket.
+- In made-up and *You were there* episodes Bo lives the story as the viewer. In *True stories* Bo presents the facts.
+- Costumes are fine, but the round face and pink cheeks always stay. Nobody else gets the bobble hat or yellow shirt.
+- Use Bo's expressions (`host({ex:'laugh'})` and so on; 15 of them, listed in `EX`) and change them often. Code, character sheets and a guide are in `longform/Bo_Style_Kit/` (start with `START_HERE.md`).
 
 ## Real episodes
 On 2 January 2027 the owner said "i love the videos except i also want some real life situations or historical events", and gave two examples: "Could You Become a Billionaire If You Woke Up in 1920?" (ends, 15:53) and "2 Hours Of Fun Facts To Make You Feel Snug As A Bug" (Trust Me Bro Compilations, made of 18 to 25 minute videos). Only their titles, descriptions, chapters and numbers were read, not the videos.
@@ -55,7 +63,7 @@ On 2 January 2027 the owner said "i love the videos except i also want some real
 - Heavy topics still have to pass approval condition 2 (advertiser-friendly). If one can't be told without failing it, pick another angle or topic.
 - Leave private living people out. Never give medical or survival advice that a real expert source doesn't back.
 - "New" here means this channel hasn't covered the event. Use our own topic, angle, script and jokes; never remake another channel's video, these two included.
-- Same stick figures, lighting, voices, length and thumbnail rules as every other episode. The A/B choices still apply; the hidden clue can be a true detail that pays off at the end.
+- Same voices, length and thumbnail rules as every other episode. The A/B choices still apply; the hidden clue can be a true detail that pays off at the end.
 
 ## How to make one
 1. Copy the newest episode's folder (without its mp4, audio and picture files). Write `script.txt` (`id|voice|text`) and `lines.json`, about 1,850 words.
