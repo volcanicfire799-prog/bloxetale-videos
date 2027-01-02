@@ -23,4 +23,4 @@ Someone in this video is hiding in plain sight. Tell us the first time you saw t
 
 #whatif #animation #storytime #robloxstory
 
-**Goes live:** not scheduled yet
+**Goes live:** Tuesday 5 January 2027, 9:00 AM Auckland
