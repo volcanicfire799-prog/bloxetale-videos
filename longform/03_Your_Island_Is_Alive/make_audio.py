@@ -20,6 +20,8 @@ def add(n,*p):
 bell=lambda f,d=1.,k=4:sum(a*np.sin(2*np.pi*f*h*t_(d))*dec(d,k*h**.5) for h,a in [(1,1),(2.01,.5),(3.02,.25),(5.4,.12)])
 thump=lambda f=60,d=.6,k=8:sw(f*2.4,f,d)*dec(d,k)
 wsh=lambda d=.4,lo=400,hi=3500:filt(noise(d),lo,hi)*np.sin(np.pi*t_(d)/d)**2
+rv0=np.random.default_rng(3).standard_normal(int(1.6*SR))*np.exp(-np.arange(int(1.6*SR))/SR*3.2); rv0/=np.sqrt((rv0**2).sum())
+rev1=lambda x:np.pad(x,(0,SR))+.6*fftconvolve(np.pad(x,(0,SR)),rv0)[:len(x)+SR]
 def S():
     s={}
     s['tick']=filt(noise(.04),1800,6000)*dec(.04,120)+.5*np.sin(2*np.pi*1500*t_(.04))*dec(.04,110)
@@ -52,8 +54,22 @@ def S():
     s['page']=env(filt(noise(.45),900,6500)*np.sin(np.pi*t_(.45)/.45)**.6,.03,.1); s['sizzle']=env(filt(noise(1.6)*(.5+(R.random(int(1.6*SR))>.97)*3),2500,9000),.1,.4); s['badum']=add(1.5,(0,thump(150,.2,18)),(.17,thump(110,.25,16)),(.42,filt(noise(1),3500,12000)*dec(1,5)*.7))
     s['dig']=add(.8,(0,filt(noise(.3),700,4800)*np.sin(np.pi*t_(.3)/.3)),(.42,filt(noise(.3),400,3000)*dec(.3,14)*.7)); s['honk']=add(.9,(0,env(saw(290,.25)*(1+.6*np.sin(2*np.pi*34*t_(.25))),.02,.06)),(.35,env(saw(260,.35)*(1+.6*np.sin(2*np.pi*34*t_(.35))),.02,.1)))
     s['car']=env(filt(noise(2.4),90,900)*np.sin(np.pi*t_(2.4)/2.4)**2,.1,.3)
+
+    # ---- episode 3: the four-note song and the island's noises ----
+    def voc(f,d,br=.1,h=(1,.45,.2,.1)): ph=2*np.pi*np.cumsum(f*(1+.009*np.sin(2*np.pi*5.2*t_(d))*np.clip(t_(d)*3,0,1)))/SR; return env(sum(a*np.sin(ph*(i+1)) for i,a in enumerate(h))+br*filt(noise(d),300,2200)*.3,.07,.2)
+    SONG=(67,71,69,74)
+    def song(tr=0,br=.1,h=(1,.45,.2,.1),off=(0,0,0,0),det=(1,),far=0): o=add(3.4,*[(i*.5,voc(mid(m+tr+off[i])*k,.52 if i<3 else 1.5,br,h)) for i,m in enumerate(SONG) for k in det]); return filt(o,None,900) if far else o
+    s['song']=song(-5); s['songman']=song(-17,.15,(1,.7,.5,.3,.15)); s['songbad']=song(-17,.2,(1,.7,.5,.3),(0,-1.4,1.2,-2.3))
+    s['songlow']=filt(song(-24,.05,(1,.6,.35,.2,.1),det=(1,1.004,2.)),45,1800); s['songfar']=rev1(song(-12,.05,(1,.3,.1),far=1))
+    gl=lambda a,b,c,d:np.sin(2*np.pi*np.cumsum(np.interp(t_(d),[0,d*.45,d],[a,b,c])*(1+.01*np.sin(2*np.pi*4.5*t_(d))))/SR)
+    s['whale']=rev1(env(gl(82,148,70,2.6)+.4*gl(164,296,140,2.6)+.2*gl(246,444,210,2.6),.4,1)); s['whalehi']=rev1(env(gl(330,560,420,1.)+.3*gl(660,1120,840,1.),.08,.3))
+    s['inhale']=filt(noise(1.1),250,2600)*(t_(1.1)/1.1)**1.6; s['exhale']=filt(noise(1.2),150,1500)*np.exp(-t_(1.2)*2.6)*np.clip(t_(1.2)*14,0,1)
+    s['sneeze']=add(1.6,(0,filt(noise(1.5),180,5200)*dec(1.5,5)*1.3),(0,env(sw(420,90,.5),.01,.2)*.8),(.02,thump(46,1.2,5)))
+    s['goat']=env(sum(np.sin(2*np.pi*np.cumsum(h*(430-70*t_(.75)))/SR)/h**.7 for h in range(1,8))*(.55+.45*np.sin(2*np.pi*14*t_(.75))),.03,.2)
+    s['ping']=bell(2350,1.6,3.4); s['bloop']=add(.5,(0,env(sw(190,620,.16),.01,.04)),(.17,env(sw(300,760,.1),.01,.04)*.5))
+    s['chain']=add(1.5,*[(float(R.random())*1.2,bell(float(R.uniform(900,2600)),.22,20)*float(R.uniform(.3,1))+0) for i in range(26)],*[(i*.11,filt(noise(.06),1500,7000)*dec(.06,60)*.6) for i in range(11)])
     return {k:v/np.abs(v).max() for k,v in s.items()}
-VOL=dict(horn=.24,rumble=.4,freeze=.36,scrib=.15,munch=.24,heart=.5,crash=.55,gravel=.27,screech=.13,airbr=.15,squeak=.16,rain=.1,type=.16,page=.16,sizzle=.1,badum=.28,dig=.2,honk=.2,car=.2,tick=.16,pop=.24,ding=.2,click=.2,whoosh=.24,rewind=.2,whistle=.15,slam=.5,boom=.42,crackle=.13,wrong=.17,correct=.24,hum=.15,hum2=.3,wind=.17,fire=.12,cheer=.2,roar=.42,stomp=.55,growl=.3,glass=.2,sparkle=.17,sand=.15,roll=.16,run=.2,gallop=.33,breath=.2,gasp=.17,lift=.14,door=.24,drum=.2,fanfare=.2,reveal=.26,sun=.36,bigdoor=.5,calm=.2,snap=.45,splash=.38,crack=.34,sink=.28,shutter=.22,flicker=.18,knock=.33,creak=.17,sniff=.25,snort=.27,step=.36,bell=.22,trap=.32)
+VOL=dict(song=.3,songman=.34,songbad=.3,songlow=.5,songfar=.3,whale=.38,whalehi=.28,inhale=.25,exhale=.28,sneeze=.55,goat=.2,ping=.3,bloop=.3,chain=.2,horn=.24,rumble=.4,freeze=.36,scrib=.15,munch=.24,heart=.5,crash=.55,gravel=.27,screech=.13,airbr=.15,squeak=.16,rain=.1,type=.16,page=.16,sizzle=.1,badum=.28,dig=.2,honk=.2,car=.2,tick=.16,pop=.24,ding=.2,click=.2,whoosh=.24,rewind=.2,whistle=.15,slam=.5,boom=.42,crackle=.13,wrong=.17,correct=.24,hum=.15,hum2=.3,wind=.17,fire=.12,cheer=.2,roar=.42,stomp=.55,growl=.3,glass=.2,sparkle=.17,sand=.15,roll=.16,run=.2,gallop=.33,breath=.2,gasp=.17,lift=.14,door=.24,drum=.2,fanfare=.2,reveal=.26,sun=.36,bigdoor=.5,calm=.2,snap=.45,splash=.38,crack=.34,sink=.28,shutter=.22,flicker=.18,knock=.33,creak=.17,sniff=.25,snort=.27,step=.36,bell=.22,trap=.32)
 # ---- music ----
 def note(kind,m,d):
     f=mid(m); t=t_(d)
@@ -98,9 +114,11 @@ def music(name,a,b,seed):
     return o
 def s(c): return L[f'{c}.1']['s']
 e_=lambda i:L[i]['e']; b_=lambda i:L[i]['s']
-SEC=[('mystery',0,b_('1.5')-.5,.95),('void',b_('1.6')-.3,s(2)-.3,.9),('quirky',s(2)-.3,b_('2.5')-.1,.85),('rex',b_('2.5')-.1,b_('2.8')+.3,1.05),('void',b_('2.9')+.2,s(4)-.3,.95),('joy',s(4)-.3,b_('4.8')-.1,.9),('cosy',b_('4.8')-.1,b_('4.9')-.1,.8),
- ('dark',b_('4.9'),b_('5.10')-.2,1.),('rex',s(6)-.3,b_('6.9')-.3,.85),('dark',b_('6.10')-.2,b_('7.11')-.1,1.),('cosy',s(8)-.3,b_('8.5')-.2,.85),('sad',b_('8.5')-.2,e_('8.12')+.8,1.),('quirky',s(9)-.3,b_('9.10')-.2,.8),('jungle',b_('9.10')-.2,b_('9.14')+1,.85),
- ('sad',s(10)-.3,b_('10.9')-.3,.95),('top',b_('10.9')-.3,b_('10.14')+.6,1.1),('rex',s(11)-.4,b_('11.3')+.1,1.2),('joy',b_('11.5')-.2,b_('11.7')-.1,.9),('top',b_('11.7'),s(12)-.3,1.1),('sad',s(12)-.3,b_('12.3')+1,.8),('end',b_('12.3')+1,T-1.2,1.05)]
+SEC=[('rex',0,b_('1.5')-.4,1.05),('void',b_('1.6')-.3,s(2)-.3,.9),('quirky',s(2)-.3,b_('2.3')-.2,.85),('cosy',b_('2.3')-.2,b_('2.6')-.2,.85),('mystery',b_('2.6')-.2,s(3)-.3,.95),('quirky',s(3)-.3,b_('3.4')-.2,.85),('rex',b_('3.5')-.2,s(4)-.3,.9),
+ ('mystery',s(4)-.3,b_('4.6')-.1,.95),('void',b_('4.8')-.2,s(5)-.3,1.),('jungle',s(5)-.3,b_('5.5')-.2,.85),('void',b_('5.6')-.1,b_('5.8')-.3,.95),('bull',b_('5.8')-.3,b_('5.9')-.1,.8),('ice',b_('5.12')-.2,s(6)-.3,.8),('cosy',s(6)-.3,b_('6.3')-.1,.85),('mystery',b_('6.3')-.1,b_('6.7')-.2,.95),('dark',b_('6.7')-.2,b_('6.9')-.1,1.),('sad',b_('6.9')-.1,s(7)-.3,1.),
+ ('quirky',s(7)-.3,b_('7.5')-.3,.85),('sad',b_('7.5')-.2,b_('7.7')-.1,.9),('void',b_('7.7')-.1,b_('7.8')-.2,.95),('cosy',b_('7.8')-.2,b_('7.11')-.1,.9),('show',b_('7.11')-.1,s(8)-.3,.8),('rex',s(8)-.3,b_('8.3')-.2,.95),('mystery',b_('8.3')-.2,b_('8.7')-.1,.9),('quirky',b_('8.7')-.1,b_('8.10')-.1,.85),('bull',b_('8.10')-.1,b_('8.12')-.2,1.),('dark',b_('8.13')-.1,b_('8.14')-.2,1.),
+ ('ice',s(9)-.3,b_('9.3')-.2,.9),('rex',b_('9.4')-.2,b_('9.6')-.2,1.2),('sad',b_('9.6')-.2,b_('9.9')-.2,1.),('top',b_('9.9')-.2,b_('9.11')-.2,.9),('joy',s(10)-.3,b_('10.7')+.6,1.1),('void',s(11)-.3,b_('11.3')-.1,1.05),('top',b_('11.3')-.1,b_('11.9')-.2,1.1),('cosy',b_('11.9')-.2,s(12)-.3,.95),
+ ('joy',s(12)-.3,b_('12.1')+2.6,.9),('sad',b_('12.3')-.2,b_('12.7')-.3,1.05),('quirky',b_('12.7')-.3,b_('12.13')-.3,.9),('end',b_('12.13')-.3,T-1,1.1)]
 mus=np.zeros((N,2))
 for i,(n,a,b,g) in enumerate(SEC): x=music(n,a,b,i+11); k=int(a*SR); m=min(len(x),N-k); mus[k:k+m]+=x[:m]*g
 fxb=np.zeros((N,2)); bank=S(); F=json.loads(Path('audio/fx.json').read_text()); miss={n for _,n,_ in F if n not in bank}; assert not miss,miss
@@ -110,11 +128,14 @@ for at,n,g in F:
 ir=R.standard_normal((int(.9*SR),2))*np.exp(-np.arange(int(.9*SR))/SR*7)[:,None]; ir/=np.sqrt((ir**2).sum(0))
 rev=lambda x,w:x+w*np.stack([fftconvolve(x[:,c],ir[:,c])[:len(x)] for c in (0,1)],1)
 v,_=sf.read('audio/voice.wav'); v=np.pad(v,(0,max(0,N-len(v))))[:N]
-vo=np.zeros(N); pa=np.zeros(N) # Theo's handwriting, read aloud, is softer and echoes
+vo=np.zeros(N); pa=np.zeros(N)
 for i,l in L.items():
-    a,b=int((l['s']-.02)*SR),int((l['e']+.05)*SR); (pa if i in ('6.12','12.4','12.5','12.7') else vo)[a:b]=v[a:b]
+    a,b=int((l['s']-.02)*SR),int((l['e']+.05)*SR); (pa if i in () else vo)[a:b]=v[a:b]
 p=filt(pa,120,6500)*1.05; V=rev(np.repeat(p[:,None],2,1),.42)+np.repeat(filt(vo,75)[:,None],2,1)
 e=np.abs(v); w=int(.25*SR); e=uf(e,w)>.006; duck=1-.52*np.clip(uf(e.astype(float),w)*1.4,0,1)
-mus=rev(mus,.16); mus*=.046/np.sqrt((mus**2).mean()); fxb*=(1-.5*np.clip(uf(e.astype(float),w)*1.4,0,1))[:,None]; mix=V*1.0+mus*duck[:,None]*.95+rev(fxb,.12)*.95
+hush=np.ones(N)
+for at,n,g in F: # the song is always heard alone
+    if n.startswith('song'): a,b=int((at-.5)*SR),int((at+3)*SR); hush[max(0,a):b]=.12
+mus*=uf(hush,int(.6*SR))[:,None]; mus=rev(mus,.16); mus*=.046/np.sqrt((mus**2).mean()); fxb*=(1-.5*np.clip(uf(e.astype(float),w)*1.4,0,1))[:,None]; mix=V*1.0+mus*duck[:,None]*.95+rev(fxb,.12)*.95
 mix=np.tanh(mix*1.05)*.98; mix[-int(.4*SR):]*=np.linspace(1,0,int(.4*SR))[:,None]; sf.write('audio/mix.wav',mix[:int(T*SR)],SR)
 r=lambda x:round(20*np.log10(np.sqrt((x**2).mean())+1e-9),1); print('voice',r(V[np.repeat(e[:,None],2,1)[:,0]]),'music under voice',r((mus*duck[:,None])[e]),'fx',r(fxb),'cues',len(F),'peak',np.abs(mix).max())
