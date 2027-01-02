@@ -1,0 +1,131 @@
+1.1|0|Nobody on this street has moved since seven minutes past three.
+1.2|0|Not the birds. Not the bus. Not the ice cream, falling off this kid's cone.
+1.3|0|You can walk right through it. You can take anything you want. You're the only thing in the whole world that still moves.
+1.4|0|At least, that's what you think. Until you look at her.
+1.5|0|She's blinking.
+1.6|0|What if time stopped, for everyone but you?
+2.1|0|Go back to this morning. It's Tuesday, and your best friend Theo has gone missing.
+2.2|0|He put his hand up at eleven o'clock. He went to the bathroom. And he never came back.
+2.3|0|Everybody thinks he went home sick. He didn't. Remember that empty chair.
+2.4|0|Now it's seven minutes past three. You're walking home with your little brother, Milo. He's six. He has a ball.
+2.5|0|The ball gets away from him. Milo runs after it. He doesn't look.
+2.6|0|And the number nine bus isn't slowing down.
+2.7|0|You can't reach him. Nobody could. So you do the only thing you have time for. You shout.
+2.8|0|Stop!
+2.9|0|And it does. All of it.
+2.10|0|The bus stops. The ball stops, in mid-air. Milo has one foot off the ground, and he's still smiling.
+2.11|0|Then you feel something cold in your hand. It's a stopwatch. And you don't own a stopwatch.
+3.1|0|Okay. Don't panic. Just grab Milo, and pull him out of the road. Right?
+3.2|0|No! Don't touch him!
+3.3|0|The world isn't frozen. You're just moving unbelievably fast. So to Milo, your hand isn't a hand. It's faster than a rocket.
+3.4|0|One soft little push from you would hurt him more than the bus would.
+3.5|0|So that's rule one. Never touch a person.
+3.6|0|You're so angry, you throw your bag at the bus. It leaves your hand. And it just hangs there.
+3.7|0|Rule two. Whatever you hold comes with you. Whatever you let go of stops.
+3.8|0|And yes, a scientist would say you can't see or breathe in here. The stopwatch doesn't seem to care.
+3.9|0|So you press the button, to start the world again. Nothing. You press it harder. Nothing. It's stuck.
+3.10|0|But Milo's safe, as long as everything's stopped. So you've got all the time in the world. Right?
+4.1|0|You wait. You wait some more. And after about an hour of being very, very scared, you get hungry.
+4.2|0|So be honest. The whole town is yours. What do you do first? Say it out loud. Three seconds.
+4.3|0|You eat a cake. Then you eat the big cake. Nobody says a word.
+4.4|0|You sit in the mayor's chair. You give the mayor a mustache. You win a staring contest with a policeman.
+4.5|0|And then you remember rule two. If you let go of something in the air, it stays in the air. So you can make stairs.
+4.6|0|You build them out of library books. Up past the trees. Up past the roofs. Until you're sitting in the sky, sharing cake with a pigeon.
+4.7|0|It's the best day of your whole life.
+4.8|0|And from up here you can see everybody in town. Every single one, right where you left them.
+4.9|0|But that bakery door is open. And you closed it.
+5.1|0|You get down, fast. You shout. Nobody answers. But one of these statues has to be faking.
+5.2|0|So you check them, one at a time. The man with the newspaper. The kid with the ice cream. The lady with the dog.
+5.3|0|And there's something wrong with the lady with the dog.
+5.4|0|You get right up to her face, and you stare. One hour. Her eyes are open.
+5.5|0|Four hours. Her eyes are half open.
+5.6|0|Eight hours. They're shut.
+5.7|0|She isn't faking. That was a blink. One normal blink. And it took all day.
+5.8|0|So time didn't stop. It's just really, really slow.
+5.9|0|And then your stomach drops. Because if she can move...
+5.10|0|So can the bus.
+6.1|0|When this started, the bus was thirty meters from Milo. Now it's twenty.
+6.2|0|Milo isn't smiling any more. He's seen it.
+6.3|0|Do the math with me. A blink takes about a third of a second. For you, it took eight hours. So one second out there is one whole day in here.
+6.4|0|And that bus does ten meters every second. You had three days. You spent one of them eating cake.
+6.5|0|You've got two days left. Then it hits him.
+6.6|0|So you climb on board. Look at the driver. He's seen Milo too. His foot is on its way to the brake.
+6.7|0|But it takes a person about a second to react. That's a whole day you don't have.
+6.8|0|So you do it for him. You crawl under the wheel, you find the brake, and...
+6.9|0|There's already a brick on it.
+6.10|0|The pedal's flat on the floor, and the bus is still coming. The brakes are broken.
+6.11|0|And taped to the brick, there's a note. Three words.
+6.12|1|I tried that.
+7.1|0|You're not alone. Somebody else is awake in here. And they've been on that bus.
+7.2|0|Now you look properly, and they're everywhere. There's a washing line on the bank. There's a bed on top of the library.
+7.3|0|And behind the clock tower, there's a wall covered in chalk marks. One for every day.
+7.4|0|You start counting. Ten. A hundred. A thousand. They go around the corner. They go all the way down the street.
+7.5|0|There are almost fifteen thousand of them.
+7.6|0|The last mark points to a door. There's a light on. A: you go in. B: you run. Quick.
+7.7|0|You go in. Of course you go in. There's a lot of stairs. And at the bottom, there's an old man, with his back to you.
+7.8|1|You took your time. I'd offer you some cake, but you ate it.
+7.9|0|He knows your name. He knows you're scared of geese. He knows who really broke the classroom window.
+7.10|0|But you only ever told one person that.
+7.11|0|And then he turns around.
+7.12|1|Hi. Sorry I missed math.
+8.1|0|It's Theo. Your best friend, Theo. And this morning, he was ten years old.
+8.2|1|I found the watch in the school bathroom. I pressed it at eleven o'clock. And it got stuck.
+8.3|0|Eleven o'clock, until seven minutes past three. For you, that was a math test, and lunch.
+8.4|0|But in here, every second is a day. Four hours is almost fifteen thousand days. That's forty years.
+8.5|0|He learned to cook. He read every book in the library, twice. He talked to the statues, so he wouldn't forget how.
+8.6|0|And on every birthday, he went to see his mom.
+8.7|0|One time, she was typing on her phone. It took her nine days. So he sat with her, for nine days, to see what it said.
+8.8|0|It said, see you at four. Love you.
+8.9|1|I'm older than my mom now. That's a weird one.
+8.10|0|It took him forty years to fix that stopwatch. He finished it yesterday. He was going home.
+8.11|0|And then he looked out of the window, and he saw Milo step into the road.
+8.12|1|If I press it, I get to go home. And he doesn't. So I put it in your hand instead.
+9.1|0|So it wasn't you that stopped the world. It was him. He came to get you, because he can't do this on his own.
+9.2|0|And he's thought of everything. Build a wall? The bus stops. The thirty people inside it don't.
+9.3|0|Turn the wheel? Then it goes straight through the bakery. And his mom's in the bakery.
+9.4|1|So then I thought about trucks.
+9.5|0|This part's real. On steep mountain roads, there's a side road full of deep, loose gravel. It's for trucks with no brakes.
+9.6|0|The wheels sink in. It drags, and it drags, and it stops. Nobody gets hurt.
+9.7|0|So you need ten meters of sand. Up to your knees. And there's only one place in town to get it.
+9.8|0|The playground. Two wheelbarrows. One day.
+9.9|1|I did the math. I can do half.
+9.10|0|So you dig. Ten loads. Fifty loads. Your hands hurt. Your back hurts. And he tells you forty years of jokes.
+9.11|1|What do you call a bus with no brakes? On time, for once.
+9.12|0|A hundred loads. Two hundred. And every time you look up, it's closer.
+9.13|0|You tip out the very last one, right in front of Milo. You're so close, you can see the jam on his chin.
+9.14|0|You did it. And the bus is one step from the sand.
+10.1|0|Now all you have to do is press the button. Theo's holding the watch. And he isn't pressing it.
+10.2|0|Because when time starts, he goes back too. He walks into that bakery, fifty years old. And his mom looks up, and says, can I help you, sir?
+10.3|1|She'll spend her whole life looking for a ten-year-old.
+10.4|0|Then he turns the watch over. There's a second button, on the back. And one tiny word. Return.
+10.5|1|It gives you your days back. Every single one. I'd be ten again.
+10.6|0|So press it! Why wouldn't you press it?
+10.7|1|Because I'd forget them. The books. The jokes. Today. I'd just be some kid who went to the bathroom.
+10.8|0|So what would you do? A: keep your forty years. B: lose them all, and go home.
+10.9|0|He thinks about it for a long time. Then he takes off his backpack, and he gives it to you.
+10.10|0|It's full of notebooks. One for every year.
+10.11|1|Somebody should remember it. I'd like it to be you.
+10.12|0|Rule one. Never touch a person. But he isn't slow. He's the one person in the whole world you can hug.
+10.13|0|So you do.
+10.14|1|On three. One. Two.
+11.1|0|The bus hits the sand.
+11.2|0|Nine meters. The wheels go in. Six meters. It's screaming. Three meters. It's still coming. Two. One.
+11.3|0|And it stops.
+11.4|0|It's so close that Milo's nose leaves a mark on the glass.
+11.5|2|Whoa. Do it again!
+11.6|0|And then the whole street screams at once. Somebody's yelling about the sand. Somebody's yelling about a cake.
+11.7|0|And you're on your knees, holding on to your brother. Because you can touch people again.
+11.8|0|Then the bakery door opens. And there's a boy. He's ten.
+11.9|3|I think I fell asleep in the bathroom. Did I miss anything?
+11.10|0|You've got forty years of him in a bag on your back. And his mom is fixing his hair.
+11.11|0|So you say, no. Not much.
+12.1|0|That night, you open the first notebook. Day one. I'm not scared. Day two. I'm a little bit scared.
+12.2|0|You read until it gets light. You laugh at the jokes. You don't laugh at the birthdays.
+12.3|0|And then you get to the very last page. And it isn't a joke.
+12.4|1|I didn't tell you this, because you would have looked. We weren't the only ones in there.
+12.5|1|There's a woman in a red coat. I thought she was a statue. But she's never in the same place twice.
+12.6|0|And I didn't tell you either. But she was there. She's been in this video seven times. Go back and find her.
+12.7|1|She isn't slow. She's pretending.
+12.8|0|You look at the stopwatch on your desk. You look out of the window.
+12.9|0|The trees are moving. The cars are moving. The rain is moving.
+12.10|0|She isn't.
