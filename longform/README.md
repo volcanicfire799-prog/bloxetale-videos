@@ -21,6 +21,12 @@ The owner has approved scripts in advance, but only when **all three** are true.
 
 If one fails, don't queue it. Write down why, and suggest a safer and clearly different version.
 
+## Thumbnails
+The owner found the first ones too gimmicky (2 January 2027). Every thumbnail is now one calm image that looks like a still from a film:
+- No big outlined words, yellow banners, or shocked and shouting faces. Only text that belongs in the scene, such as the 99 over the lift.
+- One idea, with real mood and light, and one thing to wonder about. Leave empty space.
+- It must still be clear at 210 pixels wide.
+
 ## What every episode needs
 - Series take turns: *What would you do?*, *What if?*, *Would you survive?* Episode 4 is a *Would you survive?*
 - The clean stick figures from episodes 2 and 3 exactly as they are (`web/chars2.js`), with its lighting (`web/light.js`). No redesigns.
