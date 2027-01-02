@@ -44,7 +44,7 @@ Here's how you play. You get three hearts. Every time I ask you a question, pick
 
 > Three hearts pop in. A small kid in a red cap tugs your sleeve.
 
-**PIP:** Hi. I'm Pip. Are you good at this?
+**PIP:** Hi, I'm Pip. Are you good at this?
 
 No idea. Let's find out.
 
@@ -66,7 +66,7 @@ The answer is A. Here's the secret the movies never tell you: quicksand can't sw
 
 > You lie back. Your legs pop out, one shoe missing. You roll to the door, and pull Pip out by the cap.
 
-The kickers are still stuck when the door shuts. Counter: seventy-four.
+The kickers are still stuck when the door shuts. Seventy-four left.
 
 **VO:** You helped the small one. Interesting. People don't usually do that.
 
@@ -90,9 +90,9 @@ It's B. If you walked in through a door on the outside wall, and the way out is 
 
 > Top-down view: your glowing path snakes along the right-hand wall. Other trails go in circles.
 
-So you walk. Right hand on the wall. Left hand holding Pip's hood. And something is breathing behind you.
+So you walk. Right hand on the wall. Left hand holding on to Pip. And something is breathing behind you.
 
-Step. Breath. Step. Breath.
+A step. A breath. A step. A breath.
 
 Then your fingers touch something that isn't a wall. It's warm. It's fluffy. And it's holding a little sign.
 
@@ -112,7 +112,7 @@ Everyone turns and looks at Pip. At Pip's bright red cap.
 
 **PIP:** Why is everyone looking at me?
 
-Quick. A: throw the red cap away. Or B: leave the cap, and wave something else. Anything else.
+Quick! A: throw the red cap away. Or B: leave the cap, and wave something else. Anything else.
 
 > CHOICE CARD.
 
@@ -146,7 +146,7 @@ It feels so wrong, but it's A. When freezing water hits you, your body panics be
 
 You crawl out. And lying on the ice, holding the end of a long red scarf, is Pip.
 
-**PIP:** You did it for me. Floor seven.
+**PIP:** You did it for me, on floor seven.
 
 > Counter: 22.
 
@@ -176,9 +176,9 @@ It's not a promise. You could still be wrong. You take a breath, and you switch.
 
 > Long pause. Creak. Elevator light.
 
-Up.
+Up!
 
-Half the room stayed. Most of them are on the slide. Counter: thirteen.
+Half the room stayed. Most of them are on the slide. Thirteen left.
 
 ## 8. Floor 63: The gap
 
@@ -208,7 +208,7 @@ Then the sand runs out. Three steps from the end.
 
 > Pip rolls the cap forward. It wobbles on invisible glass, and shows the last three steps, then tips over the edge and falls. And falls.
 
-You never hear it land. Counter: seven.
+You never hear it land. Seven left.
 
 ## 9. Floor 77: The nice one
 
@@ -240,13 +240,13 @@ And Pip has just sat down.
 
 You could go. Nobody would blame you. Only one person ever gets to the top, remember?
 
-You pick up Pip, and the pizza, and you walk. Counter: four.
+You pick up Pip, and the pizza, and you walk. Four left.
 
 ## 10. Floor 88: The king
 
 > Doors open. Ferns. Warm fog. A puddle on the ground ripples. Ripples again.
 
-Floor eighty-eight. Ferns. Fog. And a puddle that shakes, all by itself.
+Floor eighty-eight. Ferns, fog, and a puddle that shakes, all by itself.
 
 Boom.
 
@@ -272,7 +272,7 @@ The pizza!
 
 > You throw the pizza like a frisbee. The T. rex's pupils go huge. It bounds after it like a puppy.
 
-Best decision you ever made. Counter: two.
+Best decision you ever made. Only two left.
 
 ## 11. Floor 99: Room for one
 
@@ -316,7 +316,7 @@ There's no treasure. There's no party. There's a wall of screens, one for each f
 
 > She turns around slowly. When she speaks, it's the loudspeaker voice.
 
-**VO:** There are... two of you.
+**VO:** Oh... there are two of you.
 
 It's her. She's the voice. She won the tower, a long, long time ago. She came up alone, just like the winner before her, and the winner before him. And when she got here, she found out what the prize was.
 
