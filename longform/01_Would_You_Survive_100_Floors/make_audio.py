@@ -43,7 +43,7 @@ def S():
     s['cheer']=env(sum(filt(noise(3.6),f*.8,f*1.25)*(1+.5*np.sin(2*np.pi*(3+i*.7)*t_(3.6)+i)) for i,f in enumerate([500,800,1200,1900,2800])),.3,1.4)*.8; s['calm']=add(3,*[(i*.35,bell(mid(m),1.6,2.4)*.3) for i,m in enumerate([72,76,79,83])]); s['flicker']=add(.9,*[(a,env(np.sign(np.sin(2*np.pi*100*t_(.07)))*.5+filt(noise(.07),1500,7000)*.5,.004,.02)) for a in (0,.12,.2,.4,.62,.7)]); s['off']=env(sw(900,40,.35)*dec(.35,6),.003,.05)
     s['door']=add(.7,(0,filt(noise(.55),120,900)*np.sin(np.pi*t_(.55)/.55)),(.5,thump(70,.2,18))); s['lift']=env(np.sin(2*np.pi*np.cumsum(110+30*t_(1.5))/SR)+.4*np.sin(2*np.pi*np.cumsum(220+62*t_(1.5))/SR),.2,.3)*.3+add(1.5,*[(i*.16,filt(noise(.03),1500,5000)*dec(.03,90)*.5) for i in range(8)])
     return {k:v/np.abs(v).max() for k,v in s.items()}
-VOL=dict(tick=.16,pop=.24,ding=.2,click=.2,whoosh=.24,rewind=.2,whistle=.15,slam=.5,boom=.42,crackle=.13,wrong=.17,correct=.24,hum=.15,hum2=.3,wind=.17,fire=.12,cheer=.27,roar=.42,stomp=.55,growl=.3,glass=.2,sparkle=.17,sand=.15,roll=.16,run=.2,gallop=.33,breath=.2,gasp=.17,lift=.14,door=.24,drum=.2,fanfare=.2,reveal=.26,sun=.36,bigdoor=.5,calm=.2,snap=.45,splash=.38,crack=.45,sink=.28,shutter=.22,flicker=.18,knock=.33,creak=.17,sniff=.25,snort=.27,step=.36,bell=.22,trap=.32)
+VOL=dict(tick=.16,pop=.24,ding=.2,click=.2,whoosh=.24,rewind=.2,whistle=.15,slam=.5,boom=.42,crackle=.13,wrong=.17,correct=.24,hum=.15,hum2=.3,wind=.17,fire=.12,cheer=.2,roar=.42,stomp=.55,growl=.3,glass=.2,sparkle=.17,sand=.15,roll=.16,run=.2,gallop=.33,breath=.2,gasp=.17,lift=.14,door=.24,drum=.2,fanfare=.2,reveal=.26,sun=.36,bigdoor=.5,calm=.2,snap=.45,splash=.38,crack=.34,sink=.28,shutter=.22,flicker=.18,knock=.33,creak=.17,sniff=.25,snort=.27,step=.36,bell=.22,trap=.32)
 # ---- music ----
 def note(kind,m,d):
     f=mid(m); t=t_(d)
@@ -102,6 +102,6 @@ for i,l in L.items():
     a,b=int((l['s']-.02)*SR),int((l['e']+.05)*SR); (pa if l['v']==1 and not i.startswith('12.') else vo)[a:b]=v[a:b]
 p=filt(pa,380,3600)*1.5; p=np.tanh(p*2.2)/1.7; V=rev(np.repeat(p[:,None],2,1),.22)+np.repeat(filt(vo,75)[:,None],2,1)
 e=np.abs(v); w=int(.25*SR); e=uf(e,w)>.006; duck=1-.52*np.clip(uf(e.astype(float),w)*1.4,0,1)
-mus=rev(mus,.16); mus*=.046/np.sqrt((mus**2).mean()); mix=V*1.0+mus*duck[:,None]*.95+rev(fxb,.12)*.95
+mus=rev(mus,.16); mus*=.046/np.sqrt((mus**2).mean()); fxb*=(1-.5*np.clip(uf(e.astype(float),w)*1.4,0,1))[:,None]; mix=V*1.0+mus*duck[:,None]*.95+rev(fxb,.12)*.95
 mix=np.tanh(mix*1.05)*.98; mix[-int(.4*SR):]*=np.linspace(1,0,int(.4*SR))[:,None]; sf.write('audio/mix.wav',mix[:int(T*SR)],SR)
 r=lambda x:round(20*np.log10(np.sqrt((x**2).mean())+1e-9),1); print('voice',r(V[np.repeat(e[:,None],2,1)[:,0]]),'music under voice',r((mus*duck[:,None])[e]),'fx',r(fxb),'cues',len(F),'peak',np.abs(mix).max())
