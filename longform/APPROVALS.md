@@ -4,16 +4,16 @@ Each script is checked against the three conditions in `README.md` before it is 
 
 ## Long videos already used
 1. Would You Survive 100 Floors?
-2. What If Time Stopped For Everyone But You?
-3. What Would You Do If Your Island Was Alive?
-4. Could You Win the Worst Race in Olympic History? (the 1904 Olympic marathon)
+2. What If Time Stopped?
+3. Your Island Is Alive
+4. The Worst Olympic Race Ever (the 1904 Olympic marathon)
 
 ## Real topics already on the channel (don't use again)
 - The Titanic ("Would You Survive the Titanic?")
 - Staying awake for 11 days, medieval peasant life, the man who lived through two atomic bombs (Yamaguchi), Steven Callahan lost at sea, and the wrong turn that started World War One (all in "Would You Survive These 5 Real-Life Nightmares?")
 - The 1904 Olympic marathon (episode 4)
 
-## Episode 3: What Would You Do If Your Island Was Alive?
+## Episode 3: Your Island Is Alive
 **Decision: approved, 2 January 2027** (under the owner's standing approval)
 
 **1. New: yes, in every record we can read.**
@@ -29,7 +29,7 @@ This is our own reading, not a promise that YouTube will run ads.
 **3. Channel standards: yes.**
 12.5 minutes, widescreen, the approved stick figures, Kokoro voices, subtitles, a danger in the first 10 seconds, a countdown, four A/B choices, jokes, an emotional turn and a hidden clue.
 
-## Episode 4: Could You Win the Worst Race in Olympic History?
+## Episode 4: The Worst Olympic Race Ever
 **Decision: approved, 2 January 2027** (under the owner's standing approval)
 
 **1. New: yes, in every record we can read.**

@@ -1,4 +1,4 @@
-# Could You Win the Worst Race in Olympic History?
+# The Worst Olympic Race Ever
 
 Bloxetale longform, episode 4. Real history (*You were there*), widescreen stick-figure style.
 

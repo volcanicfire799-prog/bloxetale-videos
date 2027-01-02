@@ -1,6 +1,6 @@
 # YouTube details
 
-**Title:** What Would You Do If Your Island Was Alive?
+**Title:** Your Island Is Alive
 
 **Description**
 You live on a tiny island with 40 people, one shop and 11 goats. This morning there were 100 steps down to the beach. Now there are 94. Then 80. Then 60.

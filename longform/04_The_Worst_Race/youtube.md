@@ -1,6 +1,6 @@
 # YouTube details
 
-**Title:** Could You Win the Worst Race in Olympic History?
+**Title:** The Worst Olympic Race Ever
 
 **Description**
 Saint Louis, 1904. 32 men start the Olympic marathon. One has a nap. One gets chased by a dog. One goes in a car. And the winner has to be carried in.

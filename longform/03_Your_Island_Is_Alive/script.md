@@ -1,4 +1,4 @@
-# What Would You Do If Your Island Was Alive?
+# Your Island Is Alive
 
 Bloxetale longform, episode 3. Widescreen stick-figure style.
 

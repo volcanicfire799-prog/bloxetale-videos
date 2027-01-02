@@ -6,9 +6,9 @@ Slots: 3 Jan 2027, 5 Jan, 7 Jan, 9 Jan and so on, always two days apart, straigh
 | # | Title | Series | Goes live |
 |---|---|---|---|
 | 1 | Would You Survive 100 Floors? | Would you survive? | Sun 3 Jan 2027 |
-| 2 | What If Time Stopped For Everyone But You? | What if? | Tue 5 Jan 2027 |
-| 3 | What Would You Do If Your Island Was Alive? | What would you do? | Thu 7 Jan 2027 |
-| 4 | Could You Win the Worst Race in Olympic History? | You were there (real) | Sat 9 Jan 2027 |
+| 2 | What If Time Stopped? | What if? | Tue 5 Jan 2027 |
+| 3 | Your Island Is Alive | What would you do? | Thu 7 Jan 2027 |
+| 4 | The Worst Olympic Race Ever | You were there (real) | Sat 9 Jan 2027 |
 
 ## The three-day buffer
 - Keep at least three days of long videos finished and scheduled ahead: the next **three** slots should always be filled. If one is empty, make that episode now.
@@ -28,6 +28,9 @@ The owner called the first ones too gimmicky, then approved this look on 2 Janua
 - Always include a few words (two to four): clean bold Poppins in white, usually with one warm yellow part (`#ffcf6b`) and a soft shadow. Put them in empty space, touching nothing. They add to the title and never repeat it. Used so far: "Room for one.", "Still 3:07.", "It woke up.", "32 started. 14 finished."
 - No thick outlines, tilted words, yellow banners, or shocked and shouting faces.
 - It must still be clear at 210 pixels wide.
+
+## Titles
+The owner asked for shorter titles on 2 January 2027 ("there are alot of words"). Use **five words or fewer**, clear and curious, and don't repeat the thumbnail's words.
 
 ## What every episode needs
 - Made-up and real episodes take turns. Made-up: *What would you do?*, *What if?*, *Would you survive?* in turn. Real: *You were there* and *True stories* in turn (see below). Episode 4 was real (*You were there*). **Episode 5 is made up: *Would you survive?*** Episode 6 is real: *True stories*.

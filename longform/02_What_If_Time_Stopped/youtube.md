@@ -1,6 +1,6 @@
 # YouTube details
 
-**Title:** What If Time Stopped For Everyone But You?
+**Title:** What If Time Stopped?
 
 **Description**
 You press a stopwatch and the whole world freezes. Free cake. No math test. Best day ever.

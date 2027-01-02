@@ -1,4 +1,4 @@
-# What If Time Stopped For Everyone But You?
+# What If Time Stopped?
 
 Bloxetale longform, episode 2. Widescreen stick-figure style.
 
